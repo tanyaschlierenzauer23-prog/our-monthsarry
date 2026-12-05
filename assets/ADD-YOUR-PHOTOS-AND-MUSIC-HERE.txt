@@ -1,0 +1,1 @@
+Add cover.jpg, memory-1.jpg, memory-2.jpg, memory-3.jpg, and our-song.mp3 to this folder.
